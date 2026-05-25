@@ -1,0 +1,463 @@
+/* ===== RESET ===== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+/* ===== BODY ===== */
+body{
+    background:#0F172A;
+    color:#E2E8F0;
+
+    display:flex;
+    min-height:100vh;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar{
+    width:250px;
+    height:100vh;
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    background:#111827;
+
+    padding:25px 20px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+
+    border-right:1px solid rgba(255,255,255,0.06);
+
+    box-shadow:4px 0 20px rgba(0,0,0,0.35);
+
+    overflow-y:auto;
+}
+
+/* ===== LOGO ===== */
+.titulo-clinica{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:14px;
+
+    color:white;
+
+    margin-bottom:35px;
+}
+
+.logo-titulo{
+    width:48px;
+    height:48px;
+
+    object-fit:cover;
+
+    border-radius:14px;
+
+    box-shadow:
+        0 4px 12px rgba(0,0,0,0.25);
+}
+
+.titulo-clinica h2{
+    font-size:24px;
+    font-weight:700;
+}
+
+/* ===== MENU ===== */
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar li{
+    margin-bottom:12px;
+}
+
+.sidebar a{
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    padding:14px 16px;
+
+    color:#CBD5E1;
+    text-decoration:none;
+
+    border-radius:14px;
+
+    transition:0.2s ease;
+
+    font-size:15px;
+}
+
+.sidebar a i{
+    width:18px;
+    text-align:center;
+}
+
+.sidebar a:hover{
+    background:rgba(255,255,255,0.06);
+
+    color:#FFFFFF;
+
+    transform:translateX(4px);
+}
+
+/* ===== MENU ATIVO ===== */
+.sidebar a.active{
+    background:#2563EB;
+    color:#FFFFFF;
+
+    box-shadow:
+        0 4px 14px rgba(37,99,235,0.35);
+}
+
+/* ===== LOGOUT ===== */
+.logout{
+    background:#2563EB;
+    color:#FFFFFF !important;
+
+    justify-content:center;
+
+    font-weight:600;
+
+    border-radius:14px;
+
+    margin-top:20px;
+}
+
+.logout:hover{
+    background:#1D4ED8 !important;
+
+    transform:none !important;
+}
+
+/* ===== MAIN ===== */
+.main{
+    margin-left:250px;
+
+    width:100%;
+
+    padding:35px;
+}
+
+/* ===== TOPBAR ===== */
+.topbar{
+    margin-bottom:30px;
+}
+
+.topbar h1{
+    font-size:36px;
+    color:#FFFFFF;
+
+    margin-bottom:6px;
+
+    font-weight:700;
+}
+
+.topbar p{
+    color:#94A3B8;
+
+    font-size:15px;
+}
+
+/* ===== PESQUISA ===== */
+.pesquisa-box{
+    width:100%;
+    max-width:650px;
+
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    margin-bottom:40px;
+
+    padding:14px 18px;
+
+    background:#111827;
+
+    border-radius:16px;
+
+    border:1px solid rgba(255,255,255,0.06);
+
+    box-shadow:
+        0 6px 16px rgba(0,0,0,0.25);
+
+    transition:0.2s ease;
+}
+
+.pesquisa-box:focus-within{
+    border-color:#3B82F6;
+
+    box-shadow:
+        0 0 0 4px rgba(59,130,246,0.12),
+        0 8px 20px rgba(0,0,0,0.35);
+}
+
+.pesquisa-box i{
+    color:#94A3B8;
+    font-size:15px;
+}
+
+.pesquisa-box input{
+    flex:1;
+
+    border:none;
+    outline:none;
+
+    background:transparent;
+
+    color:#FFFFFF;
+
+    font-size:15px;
+}
+
+.pesquisa-box input::placeholder{
+    color:#64748B;
+}
+
+.pesquisa-box button{
+    background:transparent;
+
+    border:none;
+
+    color:#94A3B8;
+
+    cursor:pointer;
+
+    width:32px;
+    height:32px;
+
+    border-radius:10px;
+
+    transition:0.2s ease;
+}
+
+.pesquisa-box button:hover{
+    background:rgba(255,255,255,0.06);
+
+    color:#FFFFFF;
+}
+
+/* ===== CARDS ===== */
+.cards{
+    display:flex;
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:40px;
+}
+
+.card{
+    flex:1;
+    min-width:220px;
+
+    background:#111827;
+
+    padding:26px;
+
+    border-radius:18px;
+
+    border:1px solid rgba(255,255,255,0.05);
+
+    transition:0.2s ease;
+
+    cursor:pointer;
+
+    box-shadow:
+        0 6px 18px rgba(0,0,0,0.25);
+}
+
+.card:hover{
+    transform:translateY(-4px);
+
+    box-shadow:
+        0 12px 24px rgba(0,0,0,0.35);
+}
+
+.card:nth-child(1){
+    border-left:4px solid #3B82F6;
+}
+
+.card:nth-child(2){
+    border-left:4px solid #8B5CF6;
+}
+
+.card:nth-child(3){
+    border-left:4px solid #06B6D4;
+}
+
+.card h3{
+    color:#CBD5E1;
+
+    margin-bottom:10px;
+
+    font-size:15px;
+
+    font-weight:500;
+}
+
+.card p{
+    font-size:34px;
+
+    font-weight:700;
+
+    color:#FFFFFF;
+}
+
+/* ===== TÍTULO TABELA ===== */
+#tituloTabela{
+    margin-bottom:18px;
+
+    color:#FFFFFF;
+
+    font-size:28px;
+
+    font-weight:700;
+}
+
+/* ===== TABELA ===== */
+.table-wrapper{
+    overflow-x:auto;
+}
+
+#tabelaDados{
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:#111827;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:
+        0 8px 20px rgba(0,0,0,0.25);
+}
+
+#tabelaDados th{
+    background:#1E293B;
+
+    color:#FFFFFF;
+
+    padding:16px;
+
+    text-align:left;
+
+    font-size:12px;
+
+    text-transform:uppercase;
+
+    letter-spacing:0.5px;
+}
+
+#tabelaDados td{
+    padding:16px;
+
+    border-bottom:
+        1px solid rgba(255,255,255,0.05);
+
+    color:#E2E8F0;
+
+    font-size:14px;
+}
+
+#tabelaDados tbody tr{
+    transition:0.2s ease;
+}
+
+#tabelaDados tbody tr:hover{
+    background:rgba(255,255,255,0.03);
+}
+
+/* ===== BOTÕES ===== */
+button{
+    border:none;
+
+    padding:9px 12px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-size:13px;
+
+    transition:0.2s ease;
+
+    margin-right:6px;
+}
+
+button.editar{
+    background:#2563EB;
+    color:#FFFFFF;
+}
+
+button.editar:hover{
+    background:#1D4ED8;
+
+    transform:scale(1.04);
+}
+
+button.excluir{
+    background:#DC2626;
+    color:#FFFFFF;
+}
+
+button.excluir:hover{
+    background:#B91C1C;
+
+    transform:scale(1.04);
+}
+
+/* ===== SCROLL ===== */
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-track{
+    background:#0F172A;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#334155;
+    border-radius:10px;
+}
+
+/* ===== RESPONSIVO ===== */
+@media(max-width:900px){
+
+    body{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+        height:auto;
+
+        position:relative;
+    }
+
+    .main{
+        margin-left:0;
+
+        padding:20px;
+    }
+
+    .cards{
+        flex-direction:column;
+    }
+
+    .topbar h1{
+        font-size:28px;
+    }
+
+    .pesquisa-box{
+        max-width:100%;
+    }
+}

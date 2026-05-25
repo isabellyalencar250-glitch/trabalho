@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<title>Paciente</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+<h1>Cadastro de Paciente</h1>
+
+<form id="formPaciente">
+
+<input id="nome" type="text" placeholder="Nome" required>
+
+<input id="nascimento" type="date" required>
+
+<input id="cpf" type="text" placeholder="CPF" required>
+
+<input id="telefone" type="text" placeholder="Telefone">
+
+<textarea id="endereco" placeholder="Endereço"></textarea>
+
+<button type="submit">Cadastrar</button>
+
+</form>
+
+<hr>
+
+<h2>Lista de Pacientes</h2>
+
+<table border="1">
+<thead>
+<tr>
+<th>Nome</th>
+<th>CPF</th>
+<th>Telefone</th>
+</tr>
+</thead>
+
+<tbody id="listaPacientes"></tbody>
+</table>
+
+<script src="/paciente.js"></script>
+
+</body>
+</html>
